@@ -1,0 +1,4 @@
+- Chips
+- Beer
+- Pretzels
+- Water
